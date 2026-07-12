@@ -1,1 +1,0 @@
-# SigLIP2_Embedding
